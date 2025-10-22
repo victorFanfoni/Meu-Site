@@ -1,0 +1,86 @@
+/* Slideshow menor */
+.slideshow {
+  position: relative;
+  width: 90%;              /* menor que 100% */
+  max-width: 900px;        /* limite em desktops */
+  margin: 10px auto 0;
+  aspect-ratio: 16/9;
+  background: #D9CEA8;
+  padding: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  position: absolute;
+  top: 0; left: 0;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+.slideshow img.ativo {
+  opacity: 1;
+}
+
+/* Grid de botões menor */
+.grid-botoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); /* tamanho menor */
+  gap: 10px;
+  padding: 20px 16px;
+  max-width: 900px; /* limita a largura */
+  margin: 0 auto;  /* centraliza */
+}
+.grid-botoes button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.grid-botoes img {
+  width: 100%;
+  max-width: 100px; /* limita o tamanho dos botões */
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.3s;
+}
+.grid-botoes img:hover {
+  transform: scale(1.05);
+}
+
+/* Botão extra menor */
+.botao-extra {
+  text-align: center;
+  margin: 20px auto;
+  max-width: 400px;
+}
+.botao-extra img {
+  width: 100%;
+  max-width: 250px; /* reduz tamanho no desktop */
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+.botao-extra img:hover {
+  transform: scale(1.05);
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  align-items: center;
+  background-color: #F3E9C6;
+  padding: 8px;
+}
+.logo {
+  width: 40px;  /* menor logo */
+  height: 40px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.titulo {
+  margin-left: 10px;
+  font-size: 16px; /* texto menor */
+  color: #000;
+}
